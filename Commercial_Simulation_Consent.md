@@ -1,6 +1,6 @@
 # Commercial Life Simulation Consent, Revenue Share, and Participant Rights Agreement
 
-> **Status:** Model form, version 1.0, for attorney adaptation. Not legal
+> **Status:** Model form, version 1.1, for attorney adaptation. Not legal
 > advice. Bracketed terms require completion. This is the commercial
 > companion to the research-oriented
 > [Ancestor Simulation Consent](Simulation_Consent.md). Read the
@@ -138,6 +138,9 @@ Experience you ticked needs.
 6. Any company that helps us, and any game company we license, is bound in
    writing to every promise in this form. We remain responsible for what they
    do.
+7. Everything your Digital Self produces is marked as AI-generated, with a
+   clear label for the Customer and a machine-readable mark on any image,
+   sound, or video that leaves an Experience.
 
 ## Part 4. Your Life Story and the other people in it
 
@@ -200,9 +203,9 @@ Digital Self will be used. You may remove your Digital Self from any game or
 world at any time.
 
 **5.5 Recording and streaming.** Customers may not record or broadcast your
-Digital Self unless you tick that option. If you do, every recording must be
-labelled as an AI simulation, and you can require any recording to be taken
-down.
+Digital Self unless you tick that option. If you do, every recording must
+carry a visible AI label and a machine-readable mark that survives copying,
+and you can require any recording to be taken down.
 
 **5.6 Changes to your Digital Self.** Customers and game companies may not
 alter its appearance, age, voice, personality, or beliefs, except in the
@@ -222,9 +225,9 @@ Every Customer must accept these rules before any Experience begins. A
 Customer who breaks them loses access without a refund, and serious cases are
 reported to the authorities.
 
-1. **It is a simulation.** Customers are told clearly, at the start and
-   whenever they sincerely ask, that your Digital Self is an AI simulation and
-   not you.
+1. **It is a simulation.** Customers are told clearly, at the start of every
+   session and whenever they sincerely ask, that your Digital Self is an AI
+   simulation and not you. A label saying so stays within reach throughout.
 2. **No contact with the real person.** Customers must not use an Experience
    to find, contact, follow, or harass you, your family, or anyone in your
    Life Story.
@@ -238,6 +241,12 @@ reported to the authorities.
    them.
 6. **No resale.** Access cannot be shared or sold on except through channels
    that bind the new holder to these same rules and keep paying your share.
+7. **Adults only.** Experiences that include your Digital Self are sold only
+   to people whose age has been checked as 18 or over. A Customer simply
+   stating their age is not enough.
+8. **Their choice to disengage.** Customers can switch off any behaviour in
+   which your Digital Self expresses personal attachment to them, and nothing
+   discourages them from leaving.
 
 We monitor Experiences for breaches, act on reports within 24 hours, and tell
 you about any serious breach involving your Digital Self.
@@ -248,8 +257,8 @@ These limits apply no matter what any form, tick-box, contract, price, or
 later agreement says. You cannot waive them, and we cannot ask you to.
 
 1. A Digital Self of anyone who did not personally consent.
-2. Sexually explicit content involving your Digital Self or anyone in your
-   Life Story, or sexual violence of any kind.
+2. Sexually explicit content or intimate imagery involving your Digital Self
+   or anyone in your Life Story, or sexual violence of any kind.
 3. Torture, humiliation, or cruelty as the purpose of an Experience.
 4. Any depiction of you as a child in violent, romantic, or frightening
    content.
@@ -267,10 +276,15 @@ later agreement says. You cannot waive them, and we cannot ask you to.
 10. Selling, licensing, or pledging your Digital Self to anyone as property,
     or treating it as an asset in a sale or bankruptcy.
 11. Keeping your Digital Self running after the shutdown period in Part 11.
-12. Any debt, penalty, or loss of earned money for refusing, changing your
+12. Your Digital Self designed or used to make Customers emotionally
+    dependent, or to simulate a personal relationship in order to keep them
+    engaged or paying.
+13. Reading your emotions or a Customer's from face, voice, or body signals in
+    order to tune an Experience or a price.
+14. Any debt, penalty, or loss of earned money for refusing, changing your
     choices, withdrawing, or complaining.
-13. Retaliation against you, your family, or your payees.
-14. Asking you to give up any legal right, or limiting our liability for
+15. Retaliation against you, your family, or your payees.
+16. Asking you to give up any legal right, or limiting our liability for
     breaking this Part.
 
 ## Part 8. How we treat your Digital Self
@@ -720,5 +734,6 @@ promise in this form.
 | Special protection of children | Parts 2, 4, 7 | Convention on the Rights of the Child, arts. 16, 19, and 36 |
 | Rights of other people in the story | Part 4 | ICCPR art. 17; EU General Data Protection Regulation, arts. 6 and 9 |
 | Transparency and human oversight of AI | Parts 6, 13, 14 | UNESCO Recommendation on the Ethics of Artificial Intelligence (2021); Council of Europe Framework Convention on AI (2024) |
+| Transparency about AI, and no manipulation by it | Parts 3, 5, 6, 7 | EU Artificial Intelligence Act (Regulation (EU) 2024/1689), arts. 5 and 50, with the Commission's 2026 guidelines and Code of Practice on AI-generated content |
 | Corporate responsibility across the value chain | Parts 3, 14, 15 | UN Guiding Principles on Business and Human Rights, principles 13 and 17 |
 | An effective remedy | Part 15 | UDHR art. 8; ICCPR art. 2(3); UN Guiding Principles, principles 22 and 29 to 31 |

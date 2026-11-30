@@ -1,8 +1,9 @@
 # Ancestor Simulation Consent and Participant Rights Agreement
 
-> **Status:** Model form, version 2.0, for attorney adaptation. Not legal
+> **Status:** Model form, version 2.1, for attorney adaptation. Not legal
 > advice. Bracketed terms require completion. It replaces the 2023
-> "Simulation Consent" form. Read the [Drafting Notes](drafting-notes.md) before use: this form makes promises that only work if the oversight bodies,
+> "Simulation Consent" form. Read the [Drafting Notes](drafting-notes.md)
+> before use: this form makes promises that only work if the oversight bodies,
 > deletion process, and remedy fund it describes actually exist.
 
 This agreement is between **you**, the person named on the signature page, and
@@ -106,6 +107,17 @@ here, and only as much as each purpose needs.
    about you and becomes meaningless once we delete our copy.
 6. Any company that helps us is bound in writing to every promise in this
    form, and we remain responsible for what it does.
+7. Everything the Simulation generates is marked as AI-generated. You see a
+   clear label, and any image, sound, or video that leaves a session carries
+   a machine-readable mark that survives copying.
+
+**3.2 If you allow body signals.** Software will estimate from your body
+signals whether you may be distressed. This is a form of emotion recognition,
+and you are entitled to know when it is happening. A visible indicator shows
+whenever it is running, and you can switch it off in the middle of a session.
+It is used only to protect you. It is never used to make sessions more
+engaging, to sell you anything, or to learn about you, and nothing is kept
+after the session ends.
 
 ## Part 4. Your relatives and your ancestors
 
@@ -123,8 +135,8 @@ themselves. For that reason:
 3. **Living people appear only with their own consent.** No living person is
    depicted in the Simulation unless they have signed their own form. This
    includes your living parents and grandparents.
-4. **Ancestor Figures are labelled honestly.** Each one is marked as a
-   reconstruction. For each important detail, you can see whether it comes
+4. **Ancestor Figures are labelled honestly.** Each one is marked as an
+   AI-generated reconstruction. For each important detail, you can see whether it comes
    from a record, from genetic estimation, or from our best guess.
 5. **The dead are treated with dignity.** Ancestor Figures are not sexualized,
    mocked, or used to spread hatred, and are not shown to anyone outside your
@@ -175,6 +187,10 @@ and a conversation with a trained facilitator first.
 5. We may slow down, soften, or stop a session if we see signs that it is
    harming you. We will explain why. We will not use this as a reason to
    override your choices about your own information.
+6. Nothing in the Simulation is designed to make you emotionally dependent on
+   it or to keep you there longer. You can switch off any behaviour in which
+   a simulated person expresses personal attachment to you, and you can set a
+   time limit that the Simulation will enforce.
 
 ## Part 6. How we treat your Digital Self
 
@@ -227,10 +243,11 @@ agreement says. You cannot waive them, and we cannot ask you to.
 5. Use your Digital Self to impersonate you, deceive anyone, or influence your
    decisions, beliefs, votes, or purchases.
 6. Depict sexual violence against your Digital Self or any Ancestor Figure, or
-   place either in sexually explicit content.
+   place either in sexually explicit content or intimate imagery.
 7. Depict torture or cruelty as an end in itself.
 8. Use sessions to manipulate you, including by exploiting grief, loneliness,
-   or attachment to keep you participating or paying.
+   attachment, age, disability, or financial hardship to keep you
+   participating or paying.
 9. Identify, contact, or profile your relatives.
 10. Use anything from the Simulation to discriminate against you or anyone
     else on any ground protected by human rights law.
@@ -583,5 +600,6 @@ ethics standard.
 | Non-discrimination | Parts 7, 13 | UDHR arts. 2 and 7; UNESCO Declaration on Human Genetic Data, art. 7 |
 | Respect for communities and ancestral knowledge | Part 4 | UN Declaration on the Rights of Indigenous Peoples, art. 31; CARE Principles for Indigenous Data Governance |
 | Human oversight of AI and precaution under uncertainty | Parts 6, 13, 14 | UNESCO Recommendation on the Ethics of Artificial Intelligence (2021); Council of Europe Framework Convention on AI (2024) |
+| Transparency about AI, and no manipulation by it | Parts 3, 4, 5, 7 | EU Artificial Intelligence Act (Regulation (EU) 2024/1689), arts. 5 and 50, with the Commission's 2026 guidelines and Code of Practice on AI-generated content |
 | Fair sharing of benefits | Part 9 | UNESCO Universal Declaration on Bioethics and Human Rights, art. 15 |
 | An effective remedy | Part 15 | UDHR art. 8; ICCPR art. 2(3); UN Guiding Principles on Business and Human Rights, principles 22 and 29 to 31; UN Basic Principles on the Right to a Remedy and Reparation (2005) |

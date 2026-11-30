@@ -93,10 +93,42 @@ drafting item. Do not publish the form until they are real.
   published transparency report. Check gag-order rules.
 - **Indigenous data (Part 4, item 6).** Identify the consultation process in
   advance; do not improvise it per participant.
-- **AI disclosure rules.** EU AI Act art. 50 transparency duties for
-  synthetic likenesses, and state digital-replica statutes, apply to any
-  output shown beyond the participant. Shared sessions (item F) are the
-  exposure.
+- **AI disclosure rules.** See "EU AI rules" below. US state
+  digital-replica and synthetic-media statutes also apply to any output shown
+  beyond the participant. Shared sessions (item F) are the exposure.
+
+## EU AI rules (checked November 30, 2026)
+
+Checked against law-firm and Commission summaries, not the Official Journal
+text. Verify every date and article before relying on it. The AI Act reaches
+operators outside the EU when the system's output is used in the EU.
+
+| Rule | Status | What it means for this form |
+|---|---|---|
+| AI Act art. 50: tell people they are dealing with AI; label deepfakes; machine-readable marking of generated media | Applies since 2 August 2026. Systems already on the market have until 2 December 2026 for the marking duty | Ancestor Figures and Digital Selves resemble real people who exist or existed, so they are deepfakes in the Act's sense. Part 3.1 item 7 and Part 4 item 4 now promise both the visible label and the machine-readable mark |
+| Commission guidelines on art. 50 (C/2026/6005) and Code of Practice on AI-generated content (final 10 June 2026) | In effect. The Code is voluntary but is the recognised way to show compliance | "Existing person" is read broadly and includes people who plausibly existed. One notice at the start may not be enough. For artistic or fictional works the label may be unobtrusive but is still required. Follow the Code's marking layers and icons |
+| AI Act art. 5: banned practices, including manipulation and exploiting vulnerability from age, disability, or social or economic situation | Applies since 2 February 2025 | Part 7 item 8 now names those vulnerabilities. Part 5.2 item 6 bars engagement-driven design |
+| New art. 5 ban on AI that produces realistic intimate imagery of an identifiable person without explicit consent (added by the Digital Omnibus, Regulation (EU) 2026/1744) | Applies from 2 December 2026, with no grace period | Part 7 item 6 now covers intimate imagery as well as explicit content. Keep it a hard limit, not an opt-in |
+| Emotion recognition from biometric data: notice duty (art. 50(3)) and high-risk classification (Annex III) | Notice duty applies now. High-risk duties for Annex III systems were postponed to 2 December 2027 | Item C (body signals to detect distress) is emotion recognition. Part 3.2 gives the notice. From December 2027 it would need risk management, logging, human oversight, and conformity assessment. The alternative is to detect only physical states, such as a heart-rate threshold, without inferring emotion, which sits outside the definition. Decide which before building |
+| AI literacy (art. 4) | Applies since 2 February 2025 | Staff who run sessions and take consent need documented training |
+| Revised Product Liability Directive (2024/2853) | Applies to products placed on the market after 9 December 2026; national laws are still being passed | Software and AI are products under strict liability, which cannot be excluded by contract. Consistent with Parts 8.3 and 15.6; insure for it |
+| Digital Fairness Act (proposed 11 November 2026) | Proposal only | Would let adults switch off chatbot features that simulate a relationship to prolong engagement, and blacklist manipulative design. Part 5.2 item 6 already gives that switch |
+| EU KIDS Act (proposed 17 September 2026) | Proposal only; unlikely to apply before 2028 | Would bar relationship-simulating features likely to create dependency in minors and reject self-declared age. This form is adults-only; age must be checked, not declared |
+| GDPR changes in the Digital Omnibus | Not law. Council position agreed 21 October 2026; Parliament still working | Do not rely on any loosening. The current GDPR governs, and explicit consent remains the basis for genetic data |
+| National likeness laws, led by Denmark's bill L 49 (introduced 8 October 2026) | Bill; intended to take effect in early 2027 | Would make sharing a realistic deepfake of a person without consent unlawful. Supports the rule that living people appear only with their own consent |
+
+**Roles.** The Operator is likely both provider and deployer under the AI
+Act. Anyone else who runs the Simulation for participants is a deployer with
+its own art. 50 duties.
+
+Sources checked: [Commission, Code of Practice](https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content);
+[Commission guidelines C/2026/6005](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005);
+[Bird & Bird on the art. 50 guidelines](https://www.twobirds.com/en/insights/2026/european-commission-adopts-final-guidelines-on-ai-act-article-50-transparency-obligations-first-impr);
+[Orrick on the Digital Omnibus](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes);
+[Jones Walker on what was delayed](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/yes-august-2-still-matters-the-eu-approved-a-high-risk-ai-delay-but-most-trans.html);
+[Paul Weiss on the Digital Fairness Act](https://www.paulweiss.com/insights/client-memos/european-commission-proposes-the-digital-fairness-act);
+[Latham on the EU KIDS Act](https://www.lw.com/en/insights/eu-kids-act-eu-commission-publishes-proposal-on-child-protection-online);
+[Euronews on the Danish bill](https://www.euronews.com/2026/10/08/denmark-introduces-a-bill-protecting-peoples-faces-and-voices-from-deepfakes).
 
 ## Fit with related instruments
 
