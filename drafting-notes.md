@@ -1,0 +1,133 @@
+# Drafting Notes — Ancestor Simulation Consent
+
+Attorney notes on [Simulation_Consent.md](Simulation_Consent.md).
+Model language; not legal advice. Every citation here and in Annex A is from
+memory and must be checked against current law before anyone relies on it.
+
+## What changed from the 2023 form
+
+| 2023 form | Problem | Version 2.0 |
+|---|---|---|
+| "The digital version of you ... may continue to exist" after withdrawal | Makes withdrawal meaningless; incompatible with erasure rights | Stop within 24 hours, delete within 30 days, Deletion Certificate (Part 11). Hard limit (Part 7, item 2) |
+| One signature covers everything | Bundled consent is not specific or freely given | Ten separate choices; only one is required (Part 17) |
+| Genetic data is required | Not data-minimal | Genetic data is optional; the Simulation can run on records alone |
+| Relatives and ancestors not mentioned | Genetic data implicates people who never consented | Part 4: no relative matching, no inferences about living relatives, community consultation, right not to know |
+| "Death or suffering" accepted in one line | No limits, no participant safety, no position on the simulated self | Three hardship levels, session safeguards (Part 5), precautionary welfare rules (Part 6), absolute limits (Part 7) |
+| Research use "without any compensation" | Research bundled with service; no ethics review; open-ended | Separate opt-in, ethics-committee approval, benefit sharing (Part 9) |
+| No operator named, no oversight | Nobody accountable | Ethics Board, Participant Advocate, audits, breach notice (Part 14) |
+| No remedy | A right without a remedy | Three-step recourse, six remedy types, eight guarantees (Part 15) |
+| Silent on death, minors, capacity, sale of the company, law enforcement | | Parts 2, 12, 14.5, 14.6 |
+
+## Things that must exist before anyone signs
+
+The form is a set of operator promises. Each of these is a build item, not a
+drafting item. Do not publish the form until they are real.
+
+1. **The Operator entity.** Bracketed throughout. Nothing should be signed
+   until it exists.
+2. **Ethics Board** with the composition in Part 14.1 and a written charter
+   giving it suspension power.
+3. **Participant Advocate** with tenure protection (Part 14.2).
+4. **Independent Review Panel** rules of procedure (Part 15.3). The
+   "binds us, not you" structure is a unilateral undertaking by the Operator,
+   not arbitration. Keep it that way so no arbitration statute is triggered
+   and no court access is lost.
+5. **Remedy fund or insurance** (Part 15.6, item 4). Segregated and
+   bankruptcy-remote. A trust or surety bond is cleaner than a ledger entry.
+6. **Deletion pipeline** that actually reaches backups and subprocessors in
+   the stated windows, and produces the certificate.
+7. **Sealed-archive mode** (Part 11.3): keys held so that the Operator cannot
+   run the model without the participant.
+8. **Consent expiry and renewal reminders** (Part 11.5).
+9. **Comprehension-check logging** (Part 18) and a consent-taker who is not on
+   commission (signature block).
+10. **Counselling vendors** for Parts 4.1, 5.2, and 8.3.
+
+## Open legal items
+
+- **Research regulation.** If any research is federally funded or FDA-
+  regulated, the Common Rule (45 C.F.R. part 46) applies and an IRB must
+  approve this form. The "short version" page is written to serve as the
+  concise key-information section required by § 46.116(a)(5). Part 15.6
+  item 1 tracks the ban on exculpatory language in § 46.116(a)(6). Part 8.3
+  answers the injury-compensation disclosure. Confirm against the IRB's
+  template.
+- **GDPR and UK GDPR.** Genetic data is special-category data (art. 9);
+  explicit consent is the intended basis. A DPIA is required (art. 35).
+  Consider whether "contract" rather than "consent" is the art. 6 basis for
+  the core service, because art. 7(4) is hostile to consent bundled with a
+  contract. The form keeps genetic data optional partly for this reason.
+  Art. 22 is reflected in Part 13, item 6.
+- **US genetic-privacy statutes.** Illinois GIPA (private right of action,
+  statutory damages), California GIPA, Washington My Health My Data Act,
+  Montana and other state genetic-privacy laws, and state biometric laws
+  (Illinois BIPA) if body signals or face/voice templates are collected. Each
+  has its own consent formalities; some require a standalone authorization.
+  GINA's limits are described to participants in Part 8.1, item 4; check that
+  the description is still accurate.
+- **Neural and body-signal data.** Colorado and California have added neural
+  data to their sensitive-data definitions; Chile has constitutional
+  neurorights. Part 3 deletes body signals at session end, which is the safest
+  position. Do not lengthen retention without re-running this analysis.
+- **Minimum payment (Part 15.5, item 3).** Bracketed. A fixed sum risks being
+  attacked as a penalty in some jurisdictions; frame it as a floor on agreed
+  compensation for a harm that is real but hard to quantify, and set it at a
+  defensible figure.
+- **Fee shifting and burden of proof (Part 15.6).** These bind the Operator
+  contractually. A court will apply its own procedural rules; the clauses
+  should still operate as admissions and undertakings.
+- **Apology clause (Part 15.5, item 5).** Check local apology-privilege law so
+  the Operator can actually give one.
+- **Consideration and enforceability.** The form is both a consent and a
+  contract. Where the service is free, recite consideration or execute as a
+  deed in jurisdictions that need it.
+- **Electronic signature.** E-SIGN/UETA or eIDAS. Some genetic-privacy laws
+  want a separate written authorization; keep item B capable of standing
+  alone.
+- **Minors and adults without capacity.** Excluded outright (Part 2.1). If
+  the product ever needs proxy consent, that is a different form, with assent
+  and court or guardian safeguards.
+- **Post-mortem.** Part 12 defaults to deletion. Running a Digital Self after
+  death requires the testamentary instrument, not this form.
+- **Law-enforcement access (Part 14.5).** Consider a warrant canary and a
+  published transparency report. Check gag-order rules.
+- **Indigenous data (Part 4, item 6).** Identify the consultation process in
+  advance; do not improvise it per participant.
+- **AI disclosure rules.** EU AI Act art. 50 transparency duties for
+  synthetic likenesses, and state digital-replica statutes, apply to any
+  output shown beyond the participant. Shared sessions (item F) are the
+  exposure.
+
+## Fit with related instruments
+
+- **Not a likeness license.** Part 1.4 says so. Commercial use of a person's
+  name, voice, likeness, or Digital Self needs a separate, paid license. A
+  Digital Self made under this form must not be offered commercially on the
+  strength of this form alone.
+- **Withdrawal is stronger here than in a license.** A commercial likeness
+  license can fairly let periods already sold run to their end after consent
+  is withdrawn, because a paying counterparty has relied on it. A consent to
+  be simulated has no such counterparty, so this form lets nothing keep
+  running. Do not merge the two regimes.
+- **Personhood.** Part 6 is a set of operator conduct rules adopted under
+  uncertainty. Its closing paragraph disclaims any claim that the Digital Self
+  is a legal person, without foreclosing future law. Keep it consistent with
+  any will, trust, or terms of service that address personhood.
+- **Wills and trusts.** Part 12 defaults to deletion on death. If a
+  testamentary instrument provides for a persona that continues after death,
+  it should use the same stop mechanism as Part 11 and say plainly whether the
+  default is deletion or a sealed file held by the estate.
+- **On-chain records.** Part 3.1, item 5 forbids personal or genetic data
+  on-chain. If proof of consent is anchored on a public ledger as a hash of
+  the signed record, note that under GDPR a hash of personal data can still be
+  personal data if it can be linked back. Salt it with a per-participant
+  secret that is destroyed on withdrawal, so the anchor becomes unlinkable.
+  The form already tells the participant this is how it works.
+
+## Readability
+
+The form is written at roughly a secondary-school reading level, in second
+person, with defined terms kept to five (Simulation, Digital Self, Ancestor
+Figures, Violation, Trusted Representative). Run a readability check and a
+small comprehension test with real readers before launch, and translate
+professionally rather than by machine.

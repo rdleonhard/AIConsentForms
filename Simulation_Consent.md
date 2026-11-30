@@ -2,7 +2,7 @@
 
 > **Status:** Model form, version 2.0, for attorney adaptation. Not legal
 > advice. Bracketed terms require completion. It replaces the 2023
-> "Simulation Consent" form. Read the attorney drafting notes before use: this form makes promises that only work if the oversight bodies,
+> "Simulation Consent" form. Read the [Drafting Notes](drafting-notes.md) before use: this form makes promises that only work if the oversight bodies,
 > deletion process, and remedy fund it describes actually exist.
 
 This agreement is between **you**, the person named on the signature page, and
