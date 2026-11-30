@@ -1,6 +1,6 @@
 # Commercial Life Simulation Consent, Revenue Share, and Participant Rights Agreement
 
-> **Status:** Model form, version 1.1, for attorney adaptation. Not legal
+> **Status:** Model form, version 1.2, for attorney adaptation. Not legal
 > advice. Bracketed terms require completion. This is the commercial
 > companion to the research-oriented
 > [Ancestor Simulation Consent](Simulation_Consent.md). Read the
@@ -380,6 +380,11 @@ statements and forms the law requires. We are not your tax adviser.
 It does not buy your silence, your rights, or your agreement to anything not
 ticked in Part 17. Your rights are the same whether you earn a great deal or
 nothing.
+
+**9.10 People who appear with you.** A living person who agrees to appear as
+themselves in your Life Story receives [X]% of Gross Receipts from the
+Experiences they appear in. We pay this out of our part. It never reduces
+Your Share, and it is shown on your statement.
 
 ## Part 10. Risks and benefits
 
